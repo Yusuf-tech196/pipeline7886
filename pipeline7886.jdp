@@ -3,6 +3,7 @@ pipeline {
     stages {
         stage('build') {
             steps {
+		git 'https://github.com/Yusuf-tech196/pipeline7886.git'
                 echo "building..."
             }
         }
